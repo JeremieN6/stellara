@@ -18,13 +18,10 @@
 
         <div>
           <h2 class="font-display text-lg text-white mb-3">2. Identification du vendeur</h2>
-          <p>Stellara est édité et vendu par une personne physique.</p>
+          <p>Stellara est édité et vendu par une personne physique, immatriculée sous le numéro SIREN 877 927 640.</p>
           <p class="mt-2 text-slate-400">
             <em>
-              [À COMPLÉTER avant mise en ligne : numéro SIRET non encore communiqué ; adresse postale
-              de l'éditeur non encore communiquée. La vente commerciale de contenus payants nécessite en
-              principe une immatriculation (par exemple en auto-entrepreneur) — point à régler séparément
-              de la rédaction de cette page.]
+              [À COMPLÉTER avant mise en ligne : adresse postale de l'éditeur non encore communiquée.]
             </em>
           </p>
           <p class="mt-2">
