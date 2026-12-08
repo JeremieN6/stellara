@@ -18,11 +18,9 @@
 
         <div>
           <h2 class="font-display text-lg text-white mb-3">2. Identification du vendeur</h2>
-          <p>Stellara est édité et vendu par une personne physique, immatriculée sous le numéro SIREN 877 927 640.</p>
-          <p class="mt-2 text-slate-400">
-            <em>
-              [À COMPLÉTER avant mise en ligne : adresse postale de l'éditeur non encore communiquée.]
-            </em>
+          <p>
+            Stellara est édité et vendu par une personne physique, immatriculée sous le numéro SIREN
+            877 927 640, domiciliée au 145 Rue du Général Leclerc, 95130 Franconville, France.
           </p>
           <p class="mt-2">
             Contact : <a href="mailto:contact.stellara@sassify.fr" class="text-amber-400 hover:text-amber-300">contact.stellara@sassify.fr</a>
@@ -133,12 +131,11 @@
 
         <div>
           <h2 class="font-display text-lg text-white mb-3">11. Médiation de la consommation</h2>
-          <p class="text-slate-400">
-            <em>
-              [À COMPLÉTER avant mise en ligne : conformément à l'article L616-1 du Code de la consommation,
-              un médiateur de la consommation accrédité doit être nommé ici avec ses coordonnées complètes
-              (nom, adresse postale, site web). Aucun médiateur n'a encore été désigné à ce jour.]
-            </em>
+          <p>
+            À ce jour, Stellara n'a pas désigné de médiateur de la consommation. En cas de litige, vous
+            êtes invité à nous contacter directement à
+            <a href="mailto:contact.stellara@sassify.fr" class="text-amber-400 hover:text-amber-300">contact.stellara@sassify.fr</a>
+            afin de rechercher une solution amiable.
           </p>
         </div>
 
@@ -146,8 +143,7 @@
           <h2 class="font-display text-lg text-white mb-3">12. Droit applicable</h2>
           <p>
             Les présentes CGV sont soumises au droit français. En cas de litige, et après tentative de
-            résolution amiable (notamment via le médiateur mentionné à l'article 11), les tribunaux
-            français compétents seront seuls saisis.
+            résolution amiable (voir article 11), les tribunaux français compétents seront seuls saisis.
           </p>
         </div>
       </div>
