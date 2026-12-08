@@ -130,20 +130,13 @@
         </div>
 
         <div>
-          <h2 class="font-display text-lg text-white mb-3">11. Médiation de la consommation</h2>
+          <h2 class="font-display text-lg text-white mb-3">11. Droit applicable</h2>
           <p>
-            À ce jour, Stellara n'a pas désigné de médiateur de la consommation. En cas de litige, vous
-            êtes invité à nous contacter directement à
+            Les présentes CGV sont soumises au droit français. En cas de litige, vous pouvez nous
+            contacter directement à
             <a href="mailto:contact.stellara@sassify.fr" class="text-amber-400 hover:text-amber-300">contact.stellara@sassify.fr</a>
-            afin de rechercher une solution amiable.
-          </p>
-        </div>
-
-        <div>
-          <h2 class="font-display text-lg text-white mb-3">12. Droit applicable</h2>
-          <p>
-            Les présentes CGV sont soumises au droit français. En cas de litige, et après tentative de
-            résolution amiable (voir article 11), les tribunaux français compétents seront seuls saisis.
+            afin de rechercher une solution amiable ; à défaut, les tribunaux français compétents seront
+            seuls saisis.
           </p>
         </div>
       </div>
