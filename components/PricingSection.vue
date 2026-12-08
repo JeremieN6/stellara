@@ -81,12 +81,12 @@
         </ul>
 
         <div class="mt-8">
-          <a
+          <CheckoutConsentGate
             href="/api/stripe/create-checkout-session?productType=rapport_complet"
-            class="block w-full rounded-full border border-white/15 bg-white/5 py-3.5 text-center text-sm font-bold uppercase tracking-[0.18em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/10"
+            button-class="block w-full rounded-full border border-white/15 bg-white/5 py-3.5 text-center text-sm font-bold uppercase tracking-[0.18em] text-white transition-all duration-300 hover:-translate-y-0.5 hover:bg-white/10"
           >
             Obtenir mon rapport complet
-          </a>
+          </CheckoutConsentGate>
         </div>
       </div>
 
@@ -145,12 +145,12 @@
         </ul>
 
         <div class="mt-8">
-          <a
+          <CheckoutConsentGate
             :href="activeSubscriptionCheckoutLink"
-            class="block w-full rounded-full bg-[linear-gradient(135deg,#7c3aed_0%,#a855f7_50%,#d97706_100%)] py-3.5 text-center text-sm font-bold uppercase tracking-[0.18em] text-white shadow-[0_0_30px_rgba(124,58,237,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_50px_rgba(124,58,237,0.7)]"
+            button-class="block w-full rounded-full bg-[linear-gradient(135deg,#7c3aed_0%,#a855f7_50%,#d97706_100%)] py-3.5 text-center text-sm font-bold uppercase tracking-[0.18em] text-white shadow-[0_0_30px_rgba(124,58,237,0.5)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_0_50px_rgba(124,58,237,0.7)]"
           >
             {{ premiumCtaLabel }}
-          </a>
+          </CheckoutConsentGate>
         </div>
 
         <p class="mt-4 text-center text-xs text-slate-500">Le plan annuel est le plus avantageux si vous voulez suivre vos cycles sur la durée.</p>

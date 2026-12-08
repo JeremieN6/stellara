@@ -98,15 +98,14 @@
             >
               ✉️ Entrez votre email pour compléter votre thème
             </a>
-            <a
+            <CheckoutConsentGate
               v-else
               :href="stripeLink"
-              target="_blank"
-              rel="noopener"
-              class="rounded-full border border-amber-400/35 bg-black/55 px-4 py-1.5 text-[11px] uppercase tracking-[0.16em] text-amber-300 transition-colors hover:border-amber-300/60 hover:text-amber-100"
+              :new-tab="true"
+              button-class="rounded-full border border-amber-400/35 bg-black/55 px-4 py-1.5 text-[11px] uppercase tracking-[0.16em] text-amber-300 transition-colors hover:border-amber-300/60 hover:text-amber-100"
             >
               🔒 Débloquer la suite
-            </a>
+            </CheckoutConsentGate>
           </div>
         </div>
       </article>

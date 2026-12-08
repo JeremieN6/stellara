@@ -70,10 +70,10 @@
               <NuxtLink to="/mentions-legales" class="text-sm text-slate-400 transition hover:text-white">Mentions légales</NuxtLink>
             </li>
             <li>
-              <a href="#" class="text-sm text-slate-400 transition hover:text-white">Politique de confidentialité</a>
+              <NuxtLink to="/politique-de-confidentialite" class="text-sm text-slate-400 transition hover:text-white">Politique de confidentialité</NuxtLink>
             </li>
             <li>
-              <a href="#" class="text-sm text-slate-400 transition hover:text-white">CGV</a>
+              <NuxtLink to="/cgv" class="text-sm text-slate-400 transition hover:text-white">CGV</NuxtLink>
             </li>
             <li>
               <a href="mailto:contact.stellara@sassify.fr" class="text-sm text-slate-400 transition hover:text-white">Contact</a>
