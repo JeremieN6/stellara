@@ -38,5 +38,6 @@ export default defineEventHandler(async (event) => {
     moonSign: chart.moonSign,
     moonDegree: chart.moonDegree,
     sunSign: chart.sunSign,
+    ascendant: chart.ascendant,
   }
 })

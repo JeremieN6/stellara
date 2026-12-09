@@ -31,6 +31,10 @@
           <MoonSignCalculator />
         </div>
 
+        <div v-if="isAscendantLunarArticle" class="mt-10">
+          <MoonSignCalculator :show-ascendant="true" />
+        </div>
+
         <section class="mt-10 space-y-6">
           <article
             v-for="section in postSections"
@@ -54,6 +58,39 @@
               calculer son signe lunaire
             </NuxtLink>
             directement, sans passer par le thème complet.
+          </p>
+        </aside>
+
+        <aside v-if="isAscendantArticle" class="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 text-slate-300 sm:p-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-slate-400">À lire aussi</p>
+          <p class="mt-3 text-base leading-8 text-slate-300">
+            L'ascendant n'est que l'un des trois piliers du Big Three. Pour compléter le tableau, notre
+            <NuxtLink to="/blog/calculer-signe-lunaire-methode-pas-a-pas" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+              trouver sa lune de naissance
+            </NuxtLink>
+            donne votre signe lunaire en quelques secondes.
+          </p>
+        </aside>
+
+        <aside v-if="isTransitsArticle" class="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 text-slate-300 sm:p-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-slate-400">À lire aussi</p>
+          <p class="mt-3 text-base leading-8 text-slate-300">
+            Avant de suivre vos transits, encore faut-il connaître votre carte de naissance. Notre
+            <NuxtLink to="/blog/calculer-signe-lunaire-methode-pas-a-pas" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+              calculateur de signe lunaire
+            </NuxtLink>
+            donne ce point de départ gratuitement.
+          </p>
+        </aside>
+
+        <aside v-if="isLunarSignArticle" class="mt-10 rounded-3xl border border-white/10 bg-white/5 p-6 text-slate-300 sm:p-8">
+          <p class="text-xs uppercase tracking-[0.3em] text-slate-400">À lire aussi</p>
+          <p class="mt-3 text-base leading-8 text-slate-300">
+            Vous connaissez votre heure de naissance exacte ? Vous pouvez aussi
+            <NuxtLink to="/blog/calculer-ascendant-et-signe-lunaire" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+              calculer votre ascendant en même temps que votre signe lunaire
+            </NuxtLink>
+            avec le même outil.
           </p>
         </aside>
 
@@ -118,7 +155,10 @@ const postSections = computed<BlogSection[]>(() => {
 })
 
 const isLunarSignArticle = computed(() => normalizedSlug.value === 'calculer-signe-lunaire-methode-pas-a-pas')
+const isAscendantLunarArticle = computed(() => normalizedSlug.value === 'calculer-ascendant-et-signe-lunaire')
 const isThemeAstralGuideArticle = computed(() => normalizedSlug.value === 'theme-astral-gratuit-guide-pas-a-pas')
+const isAscendantArticle = computed(() => normalizedSlug.value === 'signe-ascendant-astrologie-difference-signe-solaire')
+const isTransitsArticle = computed(() => normalizedSlug.value === 'comprendre-transits-planetaires-theme-natal')
 
 if (!post.value) {
   throw createError({

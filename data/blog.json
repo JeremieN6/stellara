@@ -426,5 +426,39 @@
         "contenu": "En intégrant Stellara dans votre routine, vous créez un petit rituel de recul qui améliore la qualité de vos décisions. Ce format léger est souvent suffisant pour retrouver de la lisibilité dans une période chargée."
       }
     ]
+  },
+  {
+    "slug": "calculer-ascendant-et-signe-lunaire",
+    "titre": "Calculer son ascendant et son signe lunaire : la méthode complète",
+    "intro": "Signe lunaire et ascendant se calculent différemment et se confondent souvent. Utilisez le calculateur ci-dessous pour obtenir les deux en une fois, puis la méthode pour comprendre ce que chacun signifie.",
+    "date": "2026-12-09",
+    "image": "🌗",
+    "metaDescription": "Calculer son ascendant et son signe lunaire en une fois : outil gratuit, différence entre les deux, et pourquoi l'heure de naissance change tout.",
+    "sections": [
+      {
+        "sous_titre": "Deux calculs qu'on confond souvent",
+        "contenu": "Le signe lunaire et l'ascendant sont les deux notions les plus souvent mélangées en astrologie débutante, alors qu'ils répondent à des questions différentes. Le signe lunaire est la position de la Lune dans le zodiaque au moment de votre naissance : il parle de votre monde intérieur, de ce qui vous rassure et de la façon dont vous vivez vos émotions. L'ascendant, lui, est le signe qui se levait à l'horizon à l'endroit exact où vous êtes né : il parle de la première impression que vous donnez et de la façon dont vous abordez une situation nouvelle. Les deux sont utiles, mais ils ne répondent pas à la même question."
+      },
+      {
+        "sous_titre": "Pourquoi l'heure de naissance ne pèse pas pareil sur les deux",
+        "contenu": "La Lune se déplace lentement dans le zodiaque : elle reste dans le même signe pendant environ deux à trois jours, donc une erreur de quelques heures sur votre heure de naissance ne change presque jamais votre signe lunaire, sauf si vous êtes né tout près d'un changement de signe. L'ascendant, au contraire, change de signe toutes les deux heures environ puisqu'il suit la rotation de la Terre sur elle-même. Une erreur d'une heure sur l'heure de naissance peut donc faire basculer votre ascendant sur un signe voisin, ce qui explique pourquoi un ascendant calculé sans heure précise n'a aucune fiabilité, alors qu'un signe lunaire approximatif reste souvent juste."
+      },
+      {
+        "sous_titre": "Calculer les deux en une fois avec l'outil ci-dessus",
+        "contenu": "Le calculateur en haut de cet article utilise le même moteur astronomique que le reste de Stellara : il calcule la position réelle de la Lune et l'angle de l'horizon au moment exact de votre naissance, à partir de votre date, heure et lieu. Le résultat affiche votre signe lunaire et votre ascendant côte à côte, sans approximation par signe solaire ni table générique. Si l'un des deux champs (heure ou lieu) manque de précision, privilégiez d'abord le signe lunaire : il reste fiable même avec une heure approximative, contrairement à l'ascendant."
+      },
+      {
+        "sous_titre": "Que faire si vous ne connaissez pas votre heure de naissance exacte",
+        "contenu": "Sans heure de naissance fiable, mieux vaut ne pas se fier à un ascendant calculé au hasard : le résultat affiché peut être celui du signe voisin si votre heure réelle se situe près d'un changement. Dans ce cas, concentrez-vous sur votre signe lunaire, nettement moins sensible à ce type d'erreur, et cherchez votre heure de naissance exacte sur votre acte de naissance ou auprès de la mairie où vous êtes né avant de recalculer votre ascendant."
+      },
+      {
+        "sous_titre": "Lire son ascendant et son signe lunaire ensemble",
+        "contenu": "Pris isolément, chacun ne raconte qu'une partie de l'histoire. Un signe lunaire en Cancer avec un ascendant en Lion, par exemple, décrit quelqu'un dont le besoin de sécurité affective (Lune) peut être masqué par une façade sociale confiante et visible (ascendant) : les deux coexistent sans se contredire, ils s'expriment juste à des moments différents. C'est en croisant plusieurs positions comme celles-ci, et pas une seule prise isolément, qu'une lecture astrologique devient utile plutôt qu'anecdotique."
+      },
+      {
+        "sous_titre": "Aller plus loin avec un thème natal complet",
+        "contenu": "Signe lunaire et ascendant ne sont que deux pièces d'un ensemble plus large : vos 10 planètes, vos 12 maisons et les aspects qui les relient entre elles. Pour une lecture complète qui croise toutes ces positions plutôt que deux seulement, le thème natal gratuit de Stellara reprend automatiquement les mêmes informations que vous venez de saisir."
+      }
+    ]
   }
 ]

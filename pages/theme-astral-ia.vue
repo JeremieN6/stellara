@@ -67,6 +67,13 @@
               votre naissance. Ce n'est pas une approximation par signe solaire : chaque thème est
               recalculé individuellement.
             </p>
+            <p class="mt-3 text-base leading-8 text-slate-300">
+              Ce même moteur permet aussi de
+              <NuxtLink to="/blog/calculer-signe-lunaire-methode-pas-a-pas" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+                calculer son signe lunaire
+              </NuxtLink>
+              isolément, sans passer par le thème complet.
+            </p>
 
             <h3 class="mt-6 font-display text-lg text-white sm:text-xl">
               2. Une synthèse par intelligence artificielle

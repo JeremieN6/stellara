@@ -3,11 +3,17 @@
     <div class="pointer-events-none absolute -top-16 right-0 h-40 w-40 rounded-full bg-violet-500/20 blur-3xl" />
     <p class="eyebrow mb-2">Calculateur gratuit</p>
     <h2 class="font-display text-2xl leading-tight text-white sm:text-3xl">
-      Calculer mon signe lunaire
+      {{ showAscendant ? 'Calculer mon ascendant et mon signe lunaire' : 'Calculer mon signe lunaire' }}
     </h2>
     <p class="mt-2 text-sm leading-6 text-slate-300">
-      Entrez votre date, heure et lieu de naissance : le résultat s'affiche instantanément,
-      calculé à partir de la position réelle de la Lune ce jour-là.
+      <template v-if="showAscendant">
+        Entrez votre date, heure et lieu de naissance exacts : le résultat affiche votre signe
+        lunaire et votre ascendant, calculés à partir des positions réelles au moment de votre naissance.
+      </template>
+      <template v-else>
+        Entrez votre date, heure et lieu de naissance : le résultat s'affiche instantanément,
+        calculé à partir de la position réelle de la Lune ce jour-là.
+      </template>
     </p>
 
     <Transition name="fade-up" mode="out-in">
@@ -69,7 +75,7 @@
             <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" />
             <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v8z" />
           </svg>
-          <span>{{ calculating ? 'Calcul en cours...' : '✦ Calculer mon signe lunaire ✦' }}</span>
+          <span>{{ calculating ? 'Calcul en cours...' : (showAscendant ? '✦ Calculer mon ascendant et ma lune ✦' : '✦ Calculer mon signe lunaire ✦') }}</span>
         </button>
       </form>
 
@@ -81,6 +87,20 @@
         <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-300">
           {{ moonBlurb }}
         </p>
+
+        <template v-if="showAscendant && result.ascendant">
+          <p class="mt-6 text-xs uppercase tracking-[0.18em] text-slate-400">Votre ascendant</p>
+          <p class="mt-2 font-display text-3xl text-amber-300 sm:text-4xl">
+            Ascendant {{ result.ascendant }}
+          </p>
+          <p class="mx-auto mt-4 max-w-xl text-sm leading-7 text-slate-300">
+            L'ascendant dépend de l'heure exacte de naissance : il change de signe toutes les deux
+            heures environ. Pour en savoir plus sur ce qu'il signifie, consultez notre
+            <NuxtLink to="/blog/ascendant-personnalite-image" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+              article dédié à l'ascendant
+            </NuxtLink>.
+          </p>
+        </template>
         <div class="mt-6 flex flex-wrap items-center justify-center gap-4">
           <NuxtLink to="/rapport" class="cta-button">
             Obtenir mon thème astral complet
@@ -99,6 +119,12 @@
 </template>
 
 <script setup lang="ts">
+const props = defineProps<{
+  showAscendant?: boolean
+}>()
+
+const showAscendant = computed(() => props.showAscendant === true)
+
 const form = reactive({
   birthDate: '',
   birthTime: '',
@@ -231,7 +257,7 @@ const MOON_SIGN_BLURBS: Record<string, string> = {
   'Poissons': "vos frontières émotionnelles sont poreuses : vous ressentez facilement ce qui vous entoure, ce qui demande d'apprendre à vous protéger sans vous fermer.",
 }
 
-const result = ref<{ moonSign: string; moonDegree: number; sunSign: string } | null>(null)
+const result = ref<{ moonSign: string; moonDegree: number; sunSign: string; ascendant?: string } | null>(null)
 
 const moonBlurb = computed(() => {
   if (!result.value) return ''
@@ -259,7 +285,7 @@ async function calculate() {
       },
     })
 
-    result.value = res as { moonSign: string; moonDegree: number; sunSign: string }
+    result.value = res as { moonSign: string; moonDegree: number; sunSign: string; ascendant?: string }
   } catch (err) {
     console.error(err)
     errorMessage.value = 'Une erreur s\'est produite. Veuillez réessayer.'

@@ -9,6 +9,13 @@
         <p class="mx-auto mt-5 max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
           Des contenus pensés pour aider à mieux comprendre vos cycles, vos décisions et vos priorités sans jargon inutile.
         </p>
+        <p class="mx-auto mt-3 max-w-2xl text-sm leading-7 text-slate-400">
+          Envie d'un résultat immédiat plutôt qu'un article ? Notre
+          <NuxtLink to="/blog/calculer-signe-lunaire-methode-pas-a-pas" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+            calculateur de signe lunaire
+          </NuxtLink>
+          gratuit donne votre résultat en quelques secondes.
+        </p>
       </header>
 
       <section class="mt-14 grid gap-6 lg:grid-cols-3">

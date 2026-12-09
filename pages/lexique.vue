@@ -11,6 +11,13 @@
             Retrouvez les définitions essentielles pour comprendre un thème natal, les aspects,
             les transits et les notions clés comme l'ascendant ou le Big Three.
           </p>
+          <p class="mx-auto mt-3 max-w-3xl text-sm leading-7 text-slate-400 sm:text-base">
+            Pour aller droit au but sur l'un des trois piliers du Big Three, vous pouvez aussi
+            <NuxtLink to="/blog/calculer-signe-lunaire-methode-pas-a-pas" class="text-amber-400 underline decoration-amber-400/40 underline-offset-4 transition hover:text-amber-300">
+              trouver sa lune de naissance
+            </NuxtLink>
+            directement avec notre calculateur gratuit.
+          </p>
         </header>
 
         <div class="mt-8 rounded-2xl border border-white/15 bg-white/5 p-4 sm:p-5">
